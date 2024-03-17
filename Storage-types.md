@@ -1,1 +1,0 @@
-[[Category:Main config]]
