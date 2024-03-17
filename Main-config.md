@@ -65,3 +65,28 @@ health-regen-time: 10 seconds
 #If this is enabled, stat Vitality will increase the amount
 health-regen-amount: 5
 ```
+
+# Storage types
+
+
+SkRPG stores a player's statistics in a variable that itself has subcategories.  
+They are defined in the config.yml file under the "storage-types" section.
+
+There are four storage types by default
+```yaml
+storage-variables:
+  - "base" 
+  - "permanent" 
+  - "temporary"
+  - "equipment"
+  - "custom"
+```
+| Storage   | Usage                       |
+|-----------|-----------------------------|
+|base       |Is used to store the base amount given to all players by default. You can change this in the configs of each stat at 'base-amount'|
+|permanent       |Useful to store permanent stat bonus given by jobs or skills for example.|
+|equipment       |Used in SkRPGItemsAddon to store stats given by items and armor pieces|
+|temporary       |Used in SkRPGTemporaryStatsAddon to store temporary stats|
+
+"custom" is not used and is added by default as an example.  
+You can use any of these storages and more if you want with the API.
