@@ -161,3 +161,22 @@ Determines the amount of health given each time the refresh occurs.
 ## Health
 Health is treated as a statistic just like all the others.   
 To configure it, you need to edit the health.yml file in plugins/SkRPG/stats.
+
+## Action bar
+
+Allows displaying an action bar to all players with the indicated information.
+
+```yaml
+action-bar-enabled: true
+```
+Allows enabling or disabling the action bar.
+
+```yaml
+action-bar-content:
+```
+Allows editing the content of the action bar.
+You can use placeholders provided by SkRPG.
+* {health}
+* {max-health}
+* {%stat%-amount}
+* {%stat%-maxamount}
