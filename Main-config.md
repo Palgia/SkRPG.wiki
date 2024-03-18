@@ -68,7 +68,6 @@ health-regen-amount: 5
 
 # Storage types
 
-
 SkRPG stores a player's statistics in a variable that itself has subcategories.  
 They are defined in the config.yml file under the "storage-types" section.
 
@@ -90,3 +89,75 @@ storage-variables:
 
 "custom" is not used and is added by default as an example.  
 You can use any of these storages and more if you want with the API.
+
+**Note:**  
+If you're creating addons, or simply using the API's functions, it's important to stay organized.   
+Save the statistics amounts in the appropriate variables.
+
+# Updating statistics
+
+SkRPG uses specific events to continuously update the player's statistics.   
+There is also a configurable periodic refresh.
+
+```yaml
+refresh-time: 5 seconds
+```
+By default the server will check all players every 5 seconds. 
+
+This feature exists just in case, to continuously check on players.   
+However, since specific events can be configured, it's not necessary to set a high refresh rate. (This could slow down the server.)
+
+```yaml
+update-events:
+  - "equip-armor"
+  - "drop"
+  - "pickup"
+  - "death"
+  - "respawn"
+  - "kill"
+```
+
+This section details the events that update the player's statistics. It is advised not to change this.
+
+# Custom Health, Health regen and Mana
+
+
+If you wish, you can configure the players' base health points, the health regeneration system, as well as the mana regeneration system.
+
+Custom health and mana are enabled by default.
+
+## Mana
+```yaml
+mana-enabled: true
+```
+This feature will enable the mana.
+
+```yaml
+mana-regen-time: 3 seconds
+```
+Allows determining the refresh time between each mana regeneration.
+
+```yaml
+mana-regen-amount: 5
+```
+Determines the amount of mana given each time the refresh occurs.
+
+## Health regen
+```yaml
+custom-health-regen: true
+```
+Enables the custom regeneration system. This replaces Minecraft's basic regeneration.
+
+```yaml
+health-regen-time: 10 seconds
+```
+Allows determining the refresh time between each health regeneration.
+
+```yaml
+health-regen-amount: 5
+```
+Determines the amount of health given each time the refresh occurs.
+
+## Health
+Health is treated as a statistic just like all the others.   
+To configure it, you need to edit the health.yml file in plugins/SkRPG/stats.
