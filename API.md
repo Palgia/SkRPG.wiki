@@ -66,3 +66,41 @@ _Allows resetting the amount of a statistic in all storages_
 |player|player|The player targeted by the function|
 |stat|string|The stat targeted|
 
+## ▪ Register your addon
+
+**Function**: skRPGLoadAddon  
+_Allows registering a new addon. Must be used with the "skrpg complete loading" event to initialize registration when the script has finished loading. This function is vital for creating an addon._
+| Arguments (in order)   | Type | Description  |
+|-----------------------|------|--------------|
+|addon|string|The addon to register|
+|path|string|Path to your .sk|
+
+`Example: skRPGLoadAddonStorage("myaddon", "myaddon.sk") will register a new addon located in Skript/scripts/"`
+
+## ▪ Register extra storage
+
+**Function**: skRPGLoadExtraStorage  
+_Allows registering storage types without manually writing them. These will not be included in the config.yml file but will exist. This function is especially useful for addon developers. Must be used with the "skrpg complete loading" event._
+| Arguments (in order)   | Type | Description  |
+|-----------------------|------|--------------|
+|addon|string|The addon used by this function|
+|storage|string|The storage's name to register|
+
+`Example: skRPGLoadExtraStorage("myaddon", "test") will register a new storage type "test" from addon "myaddon"`
+
+# Custom events
+
+## ▪ Loading complete
+_This event is called when SkRPG has completely finished loading. This event is necessary for registering addons or storage types._  
+**Event**: skrpg complete loading   
+**Event-values**: None  
+
+## ▪ Stat updating
+_This event is called every time a player's statistics are checked and updated._  
+**Event**: skrpgupdatestat
+| Event-values (in order)| Description  |
+|----------------------- |--------------|
+|player|The event-player|
+|string|Represents the updated stat|
+
+`It is necessary to use this event to interact with statistics every time they are updated. For example, if you wish to create a script that adds statistics from another source, this event is indispensable. For an example of its use, see the SkRPGItemsAddon addon.`
