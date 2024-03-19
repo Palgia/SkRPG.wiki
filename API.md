@@ -88,7 +88,7 @@ _Allows registering storage types without manually writing them. These will not 
 
 `Example: skRPGLoadExtraStorage("myaddon", "test") will register a new storage type "test" from addon "myaddon"`
 
-## ▪ Register extra storage
+## ▪ Register extra stats
 
 **Function**: skRPGLoadExtraStat
 _Allows registering stats without manually writing them. These will not be included in the config.yml file but will exist. This function is especially useful for addon developers. Must be used with the "skrpg complete loading" event._
