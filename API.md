@@ -158,3 +158,7 @@ on skrpg complete loading:
     skRPGLoadAddon("MyAddon", "SkRPG/Main/Addons/MyAddon.sk")
 ```
 ⚠ **It is recommended to place your addons in SkRPG/Main/Addons to ensure that all scripts are started in the correct order.**
+
+## That's it !
+Just remember that using some functions requires an addon as the first parameter.  
+Just use the name of your addon you've registered before.
