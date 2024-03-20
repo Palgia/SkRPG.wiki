@@ -99,6 +99,33 @@ _Allows registering stats without manually writing them. These will not be inclu
 
 `Example: skRPGLoadExtraStat("myaddon", "test-stat") will register a new stat "test-stat" from addon "myaddon"`
 
+## ▪ Set parameters for extra stat
+
+**Function**: skRPGLoadExtraStatParameters  
+_This function is used with 'skRPGLoadExtraStat,' which allows you to create your own statistics without writing them in the configuration files. Therefore, this function serves to define the parameters of the statistic that are supposed to be indicated in the configuration files._
+| Arguments (in order)   | Type | Description  |
+|-----------------------|------|--------------|
+|addon|string|The addon used by this function|
+|stat|string|The stat's name to register|
+|parameterName|list|All parameters by their name|
+|parameterValue|list|All values of each parameter|
+
+> To configure a statistic, you need to create two distinct lists: the first contains the names of the parameters (display-name, max-level, base-amount...) and the other contains their values ("test-stat", 30, 0...). Be careful to indicate the values in the same order between each list.
+
+> See all parameters of a stat: [Stat parameters](https://github.com/Palgia/SkRPG/wiki/Custom-stats#how-it-works)
+
+``` yaml
+#Example:
+
+#Note that you don't need to set the 'id' parameter.
+set {_param-names::*} to "display-name", "base-amount", "max-level", "can-be-negative", "type"
+set {_param-values::*} to "my-stat", 0, 50, false, "PERMANENT"
+#All parameters have their values in the same order.
+
+skRPGLoadExtraStatParameters("myaddon", "my-stat", {_param-names::*}, {_param-values::*})
+#Using the function to register all parameters.
+``` 
+
 # Custom events
 
 ## ▪ Loading complete
