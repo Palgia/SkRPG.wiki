@@ -16,4 +16,7 @@ This wiki will help you configuring this skript and using the API.
   > Allows adding stats to armor and weapons
 * SkRPGTemporaryStatsAddon _(Coming soon)_
   > Allows giving temporary stats (useful for potions, boosters etc.)
-
+* SkRPGArmorSetAddon _(Coming soon)_
+  > Create custom armor sets with effects and bonuses
+* SkRPGElementalAddon _(Coming soon)_
+  > Add new stats inspired by elements and MythicMobs compatibility to define elemental weaknesses and resistance of mobs
