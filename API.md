@@ -142,3 +142,19 @@ _This event is called every time a player's statistics are checked and updated._
 |string|Represents the updated stat|
 
 `It is necessary to use this event to interact with statistics every time they are updated. For example, if you wish to create a script that adds statistics from another source, this event is indispensable. For an example of its use, see the SkRPGItemsAddon addon.`
+
+# How to create my addon
+
+Creating an addon for SkRPG is very simple. Just follow these steps:
+
+## Register the name and path
+
+Listen to the event 'skrpg complete loading' in order to register your addon just after SkRPG has finished loading its main config.  
+Then, use the function [skRPGLoadAddon](https://github.com/Palgia/SkRPG/wiki/API#-register-your-addon) to register the name and the path of your skript.
+
+``` yaml
+#Example
+on skrpg complete loading:
+    skRPGLoadAddon("MyAddon", "SkRPG/Main/Addons/MyAddon.sk")
+```
+⚠ **It is recommended to place your addons in SkRPG/Main/Addons to ensure that all scripts are started in the correct order.**
