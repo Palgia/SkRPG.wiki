@@ -99,7 +99,7 @@ _Allows registering stats without manually writing them. These will not be inclu
 
 `Example: skRPGLoadExtraStat("myaddon", "test-stat") will register a new stat "test-stat" from addon "myaddon"`
 
-## ▪ Set parameters for extra stat
+## ▪ Configure extra stat
 
 **Function**: skRPGLoadExtraStatParameters  
 _This function is used with 'skRPGLoadExtraStat,' which allows you to create your own statistics without writing them in the configuration files. Therefore, this function serves to define the parameters of the statistic that are supposed to be indicated in the configuration files._
