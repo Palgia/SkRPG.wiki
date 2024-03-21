@@ -1,7 +1,7 @@
 # How to install
 
-Put all the content in "Put all content in plugins" folder into plugins/
-Put all the content in "Put all content in scripts" folder into plugins/Skript/scripts/
+Put all the content in "Put all content in plugins" folder into plugins/  
+Put all the content in "Put all content in scripts" folder into plugins/Skript/scripts/  
 
 Reload Skript.
 
