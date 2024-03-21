@@ -12,9 +12,9 @@ This wiki will help you configuring this skript and using the API.
 
 ## 🛒 **Try some addons !**
 
-* SkRPGItemsAddon _(Coming soon)_
+* SkRPGItemsAddon _(Coming **VERY** soon)_
   > Allows adding stats to armor and weapons!
-* SkRPGTemporaryStatsAddon _(Coming soon)_
+* SkRPGTemporaryStatsAddon _(Coming **VERY** soon)_
   > Allows giving temporary stats (useful for potions, boosters etc.)
 * SkRPGArmorSetAddon _(Coming soon)_
   > Create custom armor sets with effects and bonuses!
