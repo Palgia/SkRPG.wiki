@@ -1,8 +1,15 @@
+# How to install
+
+Put all the content in "Put all content in plugins" folder into plugins/
+Put all the content in "Put all content in scripts" folder into plugins/Skript/scripts/
+
+Reload Skript.
+
+**Done !**
+
 # Main config
 
 This is the main configuration file.  
-When you download the skript, make sure to place the folder SkRPG with
-all configs inside into your plugins/ folder. _(Read README for more info)_
 
 Everything is explainded inside the file.
 
