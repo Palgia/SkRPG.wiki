@@ -14,7 +14,7 @@ This wiki will help you configuring this skript and using the API.
 
 * SkRPGItemsAddon _(See files & wiki [here](https://github.com/Palgia/SkRPGItemsAddon))_
   > Allows adding stats to armor and weapons!
-* SkRPGTemporaryStatsAddon _(Coming **VERY** soon)_
+* SkRPGTemporaryStatsAddon _(See files & wiki [here](https://github.com/Palgia/SkRPGTemporaryAddon))_
   > Allows giving temporary stats (useful for potions, boosters etc.)
 * SkRPGArmorSetAddon _(Coming soon)_
   > Create custom armor sets with effects and bonuses!
