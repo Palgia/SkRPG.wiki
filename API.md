@@ -66,6 +66,17 @@ _Allows resetting the amount of a statistic in all storages_
 |player|player|The player targeted by the function|
 |stat|string|The stat targeted|
 
+## ▪ Disable player's action bar temporarily
+
+**Function**: skRPGDisableActionBarDuration  
+_Allow disabling player's action bar for an amount of time._  
+_Can be useful if you want to send action bar messages without_  
+_stacking multiple displays_
+| Arguments (in order)   | Type | Description  |
+|-----------------------|------|--------------|
+|player|player|The player targeted by the function|
+|time|timespan|How much time action bar should be disabled|
+
 ## ▪ Register your addon
 
 **Function**: skRPGLoadAddon  
